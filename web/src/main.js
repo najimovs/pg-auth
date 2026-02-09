@@ -1,3 +1,3 @@
-const json = await ( await fetch( "http://localhost:3000" ) ).json()
+const json = await ( await fetch( "/api/notes/1" ) ).json()
 
 console.log( json )
